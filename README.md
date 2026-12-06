@@ -46,7 +46,8 @@ These devices connect wirelessly to a home router and communicate with a remote 
 
 ## 📄 Project Documentation
 
-For detailed information about the network architecture, IP addressing, device configurations, implementation, and results, refer to the project report in the `docs/` directory.
+For detailed information about the network architecture, IP addressing, device configurations, implementation, and results, refer to the Project Dcumentation.md
+directory.
 
 ---
 
